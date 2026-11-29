@@ -32,13 +32,30 @@ e-mail: wangguohuakey {at} gmail.com\n
 == Research Interests
 
 His research interests include *Machine Learning* and *Deep Learning*. Currently, he focuses on:\n
-- *Image Generation*: Diffusion, Flow Matching.
-- *Multi-model Learning*: Knowledge Distillation, Model Compression/Acceleration.  
-- *Few-label Learning*: Semi-Supervised Learning, Few-shot Learning.
+- *Multimodal Generation*: Image Generation, Video Generation, World Model.
+- *Large Language Model*: Post-Training.
 
 == Publications
 
 === Conference Articles
+
+- *BridgeEdit: Scaling Bridge Models for Precise Image Editing* \n
+Rui Song, _Guo-Hua Wang_, Tongda Xu, Tianyu Cui, Qing-Guo Chen, Weihua Luo, Yan Wang, and Jun Zhang. \n
+In: Proc. the SIGGRAPH Asia 2026 Conference Papers ([https://asia.siggraph.org/2026/ SIGGRAPH Asia 2026]), Kuala Lumpur, Malaysia, Dec 2026, pp. 1-12. \n
+[https://dl.acm.org/doi/abs/10.1145/3829340.3842247 \[ACM\]]
+
+
+- *Training-Free Image Editing with Visual Context Integration and Concept Alignment* \n
+Rui Song, Guo-Hua Wang, Qing-Guo Chen, Weihua Luo, Tongda Xu, Zhening Liu, Yan Wang, Zehong Lin, and Jun Zhang. \n
+In: Proc. the 34th ACM International Conference on Multimedia ([https://2026.acmmm.org/ MM '26]). Rio de Janeiro, Brazil, Nov 2026, pp. 9029–9038. \n
+[https://dl.acm.org/doi/10.1145/3767308.3836290 \[ACM\]][https://arxiv.org/abs/2604.04487 \[arXiv\]]
+
+
+- *Diffusion-SDPO: Safeguarded Direct Preference Optimization for Diffusion Models* \n
+Minghao Fu, _Guo-Hua Wang_, Tianyu Cui, Qing-Guo Chen, Zhao Xu, Weihua Luo, and Kaifu Zhang. \n
+In European Conference on Computer Vision ([https://eccv.ecva.net/Conferences/2026 ECCV 2026]), Malmö, Sweden, Sep 2026, pp. 468-484. \n
+[https://link.springer.com/chapter/10.1007/978-3-032-37550-6_27 \[Springer\]][https://arxiv.org/abs/2511.03317 \[arXiv\]][https://github.com/ATH-MaaS/Diffusion-SDPO \[code\]][https://huggingface.co/ATH-MaaS/Diffusion-SDPO \[model\]]
+
 
 - *TeEFusion: Blending Text Embeddings to Distill Classifier-Free Guidance* \n
 Minghao Fu, _Guo-Hua Wang_, Xiaohao Chen, Qing-Guo Chen, Zhao Xu, Weihua Luo, Kaifu Zhang. \n
@@ -76,7 +93,7 @@ In: Proc. the 34th AAAI Conference on Artificial Intelligence ([https://aaai.org
 
 === Journal Articles
 
-- *Practical Network Acceleration with Tiny Sets: Hypothesis, Theory, and Algorithm* (+His best paper+) \n 
+- *Practical Network Acceleration with Tiny Sets: Hypothesis, Theory, and Algorithm* \n 
 _Guo-Hua Wang_, Jianxin Wu. \n 
 IEEE Transactions on Pattern Analysis and Machine Intelligence ([https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=34 TPAMI]), 46(12):9272 - 9285, 2024. \n 
 [https://ieeexplore.ieee.org/document/10571608 \[IEEE Xplore\]][https://arxiv.org/abs/2303.00972 \[arXiv\]][file/Practise_Journal.pdf \[PDF\]][https://github.com/DoctorKey/Practise \[code\]] 
@@ -93,15 +110,22 @@ IEEE Transactions on Pattern Analysis and Machine Intelligence ([https://ieeexpl
 
 === Technical Reports
 
+- *TextVerifier: Seeing Beyond Recognition to Verify Chinese Text Rendering* \n
+Yiyang Chen, _Guo-Hua Wang_, Yaoli Liu, Qing-Guo Chen, Zhao Xu, Weihua Luo, and Xiujun Ma. \n 
+In arXiv preprint arXiv:2610.19551, 2026. \n
+[https://arxiv.org/abs/2610.19551 \[arXiv\]][https://github.com/ATH-MaaS/TextVerifier \[code\]][https://huggingface.co/ATH-MaaS/TextVerifier-CJK-CLIP \[model\]][https://huggingface.co/datasets/ATH-MaaS/TextRenderBench-ZH \[dataset\]]
+
+- *Efficient Scene-Text Refinement via Pixel-Space Grouped Image Generation* \n
+Yaoli Liu, _Guo-Hua Wang_, Yiyang Chen, Qing-Guo Chen, Zhao Xu, Weihua Luo, and Yao-Xiang Ding. \n
+In arXiv preprint arXiv:2610.18284, 2026. \n
+[https://arxiv.org/abs/2610.18284 \[arXiv\]][https://github.com/ATH-MaaS/PixText \[code\]][https://huggingface.co/ATH-MaaS/PixText \[model\]][https://huggingface.co/datasets/ATH-MaaS/TextRefinementBench \[dataset\]][https://huggingface.co/spaces/ATH-MaaS/PixText-Studio \[demo\]]
+
+
 - *Ovis-Image Technical Report* \n
 _Guo-Hua Wang_, Liangfu Cao, Tianyu Cui, Minghao Fu, Xiaohao Chen, Pengxin Zhan, Jianshan Zhao, Lan Li, Bowen Fu, Jiaqi Liu, Qing-Guo Chen \n 
 In arXiv preprint arXiv:2511.22982, 2025. \n
 [https://arxiv.org/abs/2511.22982 \[arXiv\]][https://github.com/AIDC-AI/Ovis-Image \[code\]][https://huggingface.co/AIDC-AI/Ovis-Image-7B \[model\]][https://huggingface.co/spaces/AIDC-AI/Ovis-Image-7B \[demo\]]
 
-- *Diffusion-SDPO: Safeguarded Direct Preference Optimization for Diffusion Models* \n
-Minghao Fu, _Guo-Hua Wang_, Tianyu Cui, Qing-Guo Chen, Zhao Xu, Weihua Luo, Kaifu Zhang \n
-In arXiv preprint arXiv:2511.03317, 2025. \n
-[https://arxiv.org/abs/2511.03317 \[arXiv\]][https://github.com/AIDC-AI/Diffusion-SDPO \[code\]][https://huggingface.co/AIDC-AI/Diffusion-SDPO \[model\]]
 
 - *Ovis-U1 Technical Report* \n
 _Guo-Hua Wang_, Shanshan Zhao, Xinjie Zhang, Liangfu Cao, Pengxin Zhan, Lunhao Duan, Shiyin Lu, Minghao Fu, Xiaohao Chen, Jianshan Zhao, Yang Li, Qing-Guo Chen \n 
@@ -161,7 +185,7 @@ _Guo-Hua Wang_
 
 === Teaching Assistant
 
-- [https://moc.wangguohua.site/ Introduction to Computation Theory], Spring, 2021 (+He builds the website+)
+- [https://moc.wangguohua.site/ Introduction to Computation Theory], Spring, 2021
 - [https://cs.nju.edu.cn/wujx/teaching_PR.html Pattern Recognition], Spring, 2021
 - [https://moc.wangguohua.site/ Introduction to Computation Theory], Spring, 2020
 - [https://cs.nju.edu.cn/wujx/teaching_PR.html Pattern Recognition], Spring, 2019
